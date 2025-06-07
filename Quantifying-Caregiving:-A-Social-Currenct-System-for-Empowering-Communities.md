@@ -1,5 +1,5 @@
 Caregiving is the backbone of every society, yet, it is often unpaid, undervalued and invisible in economic metrics.
-By implementing a social currency system, we aim to** quantify, recognize and reward caregiving work** that often goes unnoticed in GDP statistics.
+By implementing a social currency system, we aim to **quantify, recognize and reward caregiving work** that often goes unnoticed in GDP statistics.
 
 Through our Social Currency System, care activities are translated into time credits for measurabble, exchangeable value, including:
 - Assisting the elderly
